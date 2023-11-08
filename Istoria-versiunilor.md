@@ -1,1 +1,1 @@
-assd
+[USG v2.0.2](https://github.com/debalex77/USG/wiki/USG-v2.0.2)
