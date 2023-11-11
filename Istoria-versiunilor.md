@@ -1,3 +1,11 @@
+## USG v2.0.3
+* adaugat raport nou <b><u>Structura patologiilor</u></b>  
+* optimizată prezentarea elementelor generatorului de rapoarte în dependență de tipul raportului 
+* adaugată informația despre licență  
+* adaugată raportarea bug-urilor aplicației (online GitHub) în meniu principal a aplicației
+* traducerea finală interfeței aplicației în limbra rusă     
+* fixate bug-urile minore
+
 ## USG v2.0.2  
 * redenumirea fișierelor de logare după denumirea bazei de date.
 * vizualizarea fișierului de logare în timpul conectării la baza de date MySQL.
