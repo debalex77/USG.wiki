@@ -3,7 +3,8 @@
 * optimizată prezentarea elementelor generatorului de rapoarte în dependență de tipul raportului 
 * adaugată informația despre licență  
 * adaugată raportarea bug-urilor aplicației (online GitHub) în meniu principal a aplicației
-* traducerea finală interfeței aplicației în limbra rusă     
+* traducerea finală interfeței aplicației în limbra rusă
+* adăugat fișierul splash     
 * fixate bug-urile minore
 
 ## USG v2.0.2  
