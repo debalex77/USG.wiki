@@ -69,6 +69,7 @@ Setările complete, exemplu.
 
 După validarea setărilor are loc crearea primului utilizator și administrator a aplicației  
 ![Picture7](https://github.com/debalex77/USG/assets/148941267/68e52f11-e276-422c-8198-9e4b75807bfa)  
+![splash](https://github.com/debalex77/USG/assets/148941267/f18331bc-3636-4ecd-963b-0f946c0a25fb)
 
 Prima lansare a aplicației este însoțită de completarea automată a catalogului **”Investigații”** din <u>Catalogul tarifelor unice (anexa nr.3)</u>, ce se prezintă prin mesaj și prezentarea ”Istoriei versiunilor”.  
 ![Picture8](https://github.com/debalex77/USG/assets/148941267/b0fdca6b-8028-43f0-b952-7e9e929ce961)
